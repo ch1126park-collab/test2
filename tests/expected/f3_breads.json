@@ -1,0 +1,362 @@
+{
+ "_meta": {
+  "원본": "태그 legacy-start (2022-04-11, 64a1021 원본 그대로)",
+  "원본_버그": {
+   "빵 목록": "한 쪽뿐인데 쪽 이동 막대가 보이고 쪽 링크가 ?page=&page=N 꼴이다 — templates/breads/breads_index_page.html:41, templates/includes/pagination.html:19"
+  },
+  "환경": "Python 3.10.22 · Django 4.0.10 · Wagtail 2.16.3"
+ },
+ "빵 목록": {
+  "breadcrumb": "Home Breads",
+  "links": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "main": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "빵 목록 ?page=0": {
+  "breadcrumb": "Home Breads",
+  "links": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "main": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "빵 목록 ?page=1": {
+  "breadcrumb": "Home Breads",
+  "links": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "main": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "빵 목록 ?page=2": {
+  "breadcrumb": "Home Breads",
+  "links": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "main": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "빵 목록 ?page=abc": {
+  "breadcrumb": "Home Breads",
+  "links": [
+   [
+    "Bolani Origin Afghanistan Type Flatbread",
+    "/breads/bolani/"
+   ],
+   [
+    "Black bread Origin Scandinavia Type Rye bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+    "/breads/bhakri/"
+   ],
+   [
+    "Bazin Origin Libya Type Unleavened bread",
+    "/breads/bazin/"
+   ],
+   [
+    "Bammy Origin Jamaica Type Flatbread",
+    "/breads/bammy/"
+   ],
+   [
+    "Baguette Origin France Type Yeast bread",
+    "/breads/baguette-french-stick-french-bread/"
+   ],
+   [
+    "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+    "/breads/bagel/"
+   ],
+   [
+    "Arepa Origin South America (Northern) Type Cornbread",
+    "/breads/arepa/"
+   ],
+   [
+    "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+    "/breads/appam-hoppers/"
+   ],
+   [
+    "Anpan Origin Japan Type Sweet bun",
+    "/breads/anpan/"
+   ],
+   [
+    "Anadama Origin United States (New England) Type Yeast bread",
+    "/breads/anadama-bread/"
+   ]
+  ],
+  "main": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Breads"
+ },
+ "빵 상세 /breads/anadama-bread/": {
+  "breadcrumb": "Home Breads Anadama",
+  "links": [],
+  "main": "Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Anadama"
+ },
+ "빵 상세 /breads/anpan/": {
+  "breadcrumb": "Home Breads Anpan",
+  "links": [],
+  "main": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Anpan"
+ },
+ "빵 상세 /breads/appam-hoppers/": {
+  "breadcrumb": "Home Breads Appam",
+  "links": [],
+  "main": "Appam Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner. Origin India (Kerala) Sri Lanka Type Varies widely",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Appam"
+ },
+ "빵 상세 /breads/arepa/": {
+  "breadcrumb": "Home Breads Arepa",
+  "links": [],
+  "main": "Arepa Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela. Origin South America (Northern) Type Cornbread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Arepa"
+ },
+ "빵 상세 /breads/bagel/": {
+  "breadcrumb": "Home Breads Bagel",
+  "links": [],
+  "main": "Bagel Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century. Origin Polish/Ashkenazi Jewish Type Yeast bread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Bagel"
+ },
+ "빵 상세 /breads/baguette-french-stick-french-bread/": {
+  "breadcrumb": "Home Breads Baguette",
+  "links": [],
+  "main": "Baguette A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long. Origin France Type Yeast bread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Baguette"
+ },
+ "빵 상세 /breads/bammy/": {
+  "breadcrumb": "Home Breads Bammy",
+  "links": [],
+  "main": "Bammy Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack. Origin Jamaica Type Flatbread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Bammy"
+ },
+ "빵 상세 /breads/bazin/": {
+  "breadcrumb": "Home Breads Bazin",
+  "links": [],
+  "main": "Bazin When consumed, bazin may be \"crumpled and eaten with the fingers.\" Origin Libya Type Unleavened bread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Bazin"
+ },
+ "빵 상세 /breads/bhakri/": {
+  "breadcrumb": "Home Breads Bhakri",
+  "links": [],
+  "main": "Bhakri Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat. Origin India Pakistan Type Unleavened Flatbread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Bhakri"
+ },
+ "빵 상세 /breads/black-bread/": {
+  "breadcrumb": "Home Breads Black bread",
+  "links": [],
+  "main": "Black bread Rye bread is a type of bread made with various proportions of flour from rye grain Origin Scandinavia Type Rye bread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Black bread"
+ },
+ "빵 상세 /breads/bolani/": {
+  "breadcrumb": "Home Breads Bolani",
+  "links": [],
+  "main": "Bolani Perakai is made for special occasions like birthday parties, engagement parties or holidays. Origin Afghanistan Type Flatbread",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Bolani"
+ }
+}

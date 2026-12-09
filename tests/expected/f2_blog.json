@@ -1,0 +1,426 @@
+{
+ "_meta": {
+  "원본": "태그 legacy-start (2022-04-11, 64a1021 원본 그대로)",
+  "원본_버그": {
+   "태그 링크": "태그 링크 끝에 /가 없어 한 번 이동한 뒤 열린다 — blog/models.py:118"
+  },
+  "환경": "Python 3.10.22 · Django 4.0.10 · Wagtail 2.16.3"
+ },
+ "글 목록": {
+  "breadcrumb": "Home Blog",
+  "links": [
+   [
+    "baking",
+    "/blog/tags/baking"
+   ],
+   [
+    "dessert",
+    "/blog/tags/dessert"
+   ],
+   [
+    "fermentation",
+    "/blog/tags/fermentation"
+   ],
+   [
+    "fire",
+    "/blog/tags/fire"
+   ],
+   [
+    "grain",
+    "/blog/tags/grain"
+   ],
+   [
+    "sandwich",
+    "/blog/tags/sandwich"
+   ],
+   [
+    "soda",
+    "/blog/tags/soda"
+   ],
+   [
+    "yeast",
+    "/blog/tags/yeast"
+   ],
+   [
+    "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+    "/blog/desserts-benefits/"
+   ],
+   [
+    "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+    "/blog/wild-yeast/"
+   ]
+  ],
+  "main": "Blog Welcome to our blog baking dessert fermentation fire grain sandwich soda yeast The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+ },
+ "글이 없는 태그(pineapple)": {
+  "chain": [],
+  "final_url": "/blog/tags/pineapple/",
+  "page": {
+   "breadcrumb": "",
+   "links": [],
+   "main": "Viewing all blog posts by pineapple Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry.",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "없는 태그": {
+  "chain": [
+   [
+    302,
+    "/blog/"
+   ]
+  ],
+  "final_url": "/blog/",
+  "page": {
+   "breadcrumb": "Home Blog",
+   "links": [
+    [
+     "baking",
+     "/blog/tags/baking"
+    ],
+    [
+     "dessert",
+     "/blog/tags/dessert"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ],
+    [
+     "fire",
+     "/blog/tags/fire"
+    ],
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "sandwich",
+     "/blog/tags/sandwich"
+    ],
+    [
+     "soda",
+     "/blog/tags/soda"
+    ],
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+     "/blog/desserts-benefits/"
+    ],
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ],
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ]
+   ],
+   "main": "Blog Welcome to our blog baking dessert fermentation fire grain sandwich soda yeast The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+   "messages": "There are no blog posts tagged with \"no-such-tag\"",
+   "status": 200,
+   "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+  }
+ },
+ "태그 링크 → /blog/tags/baking": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/baking/"
+   ]
+  ],
+  "final_url": "/blog/tags/baking/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "main": "Viewing all blog posts by baking The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/dessert": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/dessert/"
+   ]
+  ],
+  "final_url": "/blog/tags/dessert/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+     "/blog/desserts-benefits/"
+    ]
+   ],
+   "main": "Viewing all blog posts by dessert Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/fermentation": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/fermentation/"
+   ]
+  ],
+  "final_url": "/blog/tags/fermentation/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ]
+   ],
+   "main": "Viewing all blog posts by fermentation Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/fire": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/fire/"
+   ]
+  ],
+  "final_url": "/blog/tags/fire/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ]
+   ],
+   "main": "Viewing all blog posts by fire Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/grain": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/grain/"
+   ]
+  ],
+  "final_url": "/blog/tags/grain/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "main": "Viewing all blog posts by grain The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/sandwich": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/sandwich/"
+   ]
+  ],
+  "final_url": "/blog/tags/sandwich/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ]
+   ],
+   "main": "Viewing all blog posts by sandwich The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/soda": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/soda/"
+   ]
+  ],
+  "final_url": "/blog/tags/soda/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "main": "Viewing all blog posts by soda The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 링크 → /blog/tags/yeast": {
+  "chain": [
+   [
+    301,
+    "/blog/tags/yeast/"
+   ]
+  ],
+  "final_url": "/blog/tags/yeast/",
+  "page": {
+   "breadcrumb": "",
+   "links": [
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ],
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ]
+   ],
+   "main": "Viewing all blog posts by yeast Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery"
+  }
+ },
+ "태그 이름 없이 /blog/tags/": {
+  "chain": [
+   [
+    302,
+    "/blog/"
+   ]
+  ],
+  "final_url": "/blog/",
+  "page": {
+   "breadcrumb": "Home Blog",
+   "links": [
+    [
+     "baking",
+     "/blog/tags/baking"
+    ],
+    [
+     "dessert",
+     "/blog/tags/dessert"
+    ],
+    [
+     "fermentation",
+     "/blog/tags/fermentation"
+    ],
+    [
+     "fire",
+     "/blog/tags/fire"
+    ],
+    [
+     "grain",
+     "/blog/tags/grain"
+    ],
+    [
+     "sandwich",
+     "/blog/tags/sandwich"
+    ],
+    [
+     "soda",
+     "/blog/tags/soda"
+    ],
+    [
+     "yeast",
+     "/blog/tags/yeast"
+    ],
+    [
+     "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+     "/blog/desserts-benefits/"
+    ],
+    [
+     "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "/blog/sliced-bread/"
+    ],
+    [
+     "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+     "/blog/wild-yeast/"
+    ]
+   ],
+   "main": "Blog Welcome to our blog baking dessert fermentation fire grain sandwich soda yeast The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+   "messages": "",
+   "status": 200,
+   "title": "Wagtail demo bakery Wagtail Bakeries Blog"
+  }
+ }
+}

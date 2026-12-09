@@ -1,0 +1,55 @@
+{
+ "_meta": {
+  "원본": "태그 legacy-start (2022-04-11, 64a1021 원본 그대로)",
+  "원본_버그": {},
+  "환경": "Python 3.10.22 · Django 4.0.10 · Wagtail 2.16.3"
+ },
+ "양식": {
+  "breadcrumb": "Home Contact Us",
+  "links": [],
+  "main": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject* Your Name* Your Email* Purpose* Comment Question Feedback Body* What's on your mind?",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Contact Us"
+ },
+ "정상 제출 → 감사 화면": {
+  "breadcrumb": "Home Contact Us",
+  "links": [],
+  "main": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+  "messages": "",
+  "status": 200,
+  "title": "Wagtail demo bakery Contact Us"
+ },
+ "정상 제출 뒤 저장과 메일": {
+  "보낸 메일": [
+   {
+    "받는이": [
+     "us@example.com"
+    ],
+    "보낸이": "you@example.com",
+    "본문": "Subject: 테스트 제목\nYour Name: 홍길동\nYour Email: hong@example.com\nPurpose: Feedback\nBody: 테스트 문의입니다.",
+    "제목": "Contact message from Wagtail Demo site"
+   }
+  ],
+  "저장된 내용": {
+   "body": "테스트 문의입니다.",
+   "purpose": "Feedback",
+   "subject": "테스트 제목",
+   "your_email": "hong@example.com",
+   "your_name": "홍길동"
+  },
+  "저장된 제출 수 증가": 1
+ },
+ "필수값 빠짐 → 오류 화면": {
+  "breadcrumb": "Home Contact Us",
+  "links": [],
+  "main": "Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. This field is required. Subject* Your Name* Your Email* Purpose* Comment Question Feedback Body* What's on your mind?",
+  "messages": "This field is required.",
+  "status": 200,
+  "title": "Wagtail demo bakery Contact Us"
+ },
+ "필수값 빠짐 뒤 저장과 메일": {
+  "보낸 메일 수": 0,
+  "저장된 제출 수 증가": 0
+ }
+}
